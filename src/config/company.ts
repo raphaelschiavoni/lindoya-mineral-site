@@ -6,8 +6,8 @@
  */
 export const companyInfo = {
   companyName: "Lindóya Mineral",
-  legalName: "", // Razão social — a preencher
-  cnpj: "", // CNPJ — a preencher
+  legalName: "Mineradora Lindoiana Ltda.",
+  cnpj: "46.960.474/0001-86",
   foundedYear: 1952,
   slogan: "Distribuindo saúde até você",
   tagline: "Levamos saúde e tradição até você",

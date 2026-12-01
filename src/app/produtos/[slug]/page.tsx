@@ -3,6 +3,11 @@ import { notFound } from "next/navigation";
 import Image from "next/image";
 import { Check, MessageCircle, Droplet } from "lucide-react";
 import { products, getProductBySlug, getRelatedProducts } from "@/data/products";
+import {
+  chemicalComposition,
+  physicoChemical,
+  waterClassification,
+} from "@/data/composition";
 import { siteConfig } from "@/config/site";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { ProductBadge } from "@/components/ui/ProductBadge";
@@ -150,9 +155,36 @@ export default async function ProductPage({ params }: Params) {
                   </div>
                 ))}
               </dl>
-              <p className="mt-3 font-sans text-xs italic text-muted">
-                Composição química e informações da embalagem serão adicionadas
-                após validação técnica da empresa.
+            </div>
+
+            {/* Composição oficial (rótulo) */}
+            <div className="rounded-card border border-silver bg-offwhite p-5">
+              <h2 className="font-serif text-xl font-medium text-navy">
+                Composição química <span className="text-sm text-muted">(mg/L)</span>
+              </h2>
+              <dl className="mt-3 grid grid-cols-1 gap-x-6 sm:grid-cols-2">
+                {chemicalComposition.map((c) => (
+                  <div key={c.label} className="flex justify-between border-b border-silver/70 py-1.5 font-sans text-sm">
+                    <dt className="text-muted">{c.label}</dt>
+                    <dd className="font-medium text-navy">{c.value}</dd>
+                  </div>
+                ))}
+              </dl>
+
+              <h3 className="mt-5 font-serif text-lg font-medium text-navy">
+                Características físico-químicas
+              </h3>
+              <dl className="mt-2 flex flex-col">
+                {physicoChemical.map((c) => (
+                  <div key={c.label} className="flex justify-between gap-4 border-b border-silver/70 py-1.5 font-sans text-sm">
+                    <dt className="text-muted">{c.label}</dt>
+                    <dd className="shrink-0 font-medium text-navy">{c.value}</dd>
+                  </div>
+                ))}
+              </dl>
+
+              <p className="mt-4 font-sans text-xs text-muted">
+                Classificação: {waterClassification}.
               </p>
             </div>
 
