@@ -93,7 +93,7 @@ export default function HomePage() {
           <Reveal direction="left" className="relative order-2 flex justify-center lg:order-1">
             <div className="relative aspect-square w-full max-w-md">
               <Image
-                src="/images/logo-lindoya-fonte-cristal.png"
+                src="/images/logo-lindoya-cristal.png"
                 alt="Logotipo Lindóya Mineral — Fonte Cristal"
                 fill
                 sizes="(max-width: 768px) 80vw, 420px"

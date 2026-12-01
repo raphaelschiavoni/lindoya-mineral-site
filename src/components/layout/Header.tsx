@@ -39,10 +39,10 @@ export function Header() {
         <div className="container flex items-center justify-between gap-4">
           <Link href="/" aria-label="Lindóya Mineral — página inicial" className="relative z-10 flex items-center">
             <Image
-              src="/images/logo-lindoya-fonte-cristal.png"
+              src="/images/logo-lindoya-cristal.png"
               alt="Lindóya Mineral — Fonte de pureza e tradição"
-              width={92}
-              height={80}
+              width={96}
+              height={96}
               priority
               className={cn(
                 "w-auto object-contain transition-all duration-300",

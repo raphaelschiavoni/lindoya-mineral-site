@@ -18,10 +18,10 @@ export function Footer() {
         <div className="grid gap-10 lg:grid-cols-[1.4fr_repeat(3,1fr)]">
           <div className="flex flex-col gap-5">
             <Image
-              src="/images/logo-lindoya-fonte-cristal.png"
+              src="/images/logo-lindoya-cristal.png"
               alt="Lindóya Mineral"
-              width={161}
-              height={140}
+              width={120}
+              height={120}
               className="h-24 w-auto self-start object-contain object-left brightness-0 invert"
             />
             <div className="flex flex-col gap-2 font-sans text-sm">

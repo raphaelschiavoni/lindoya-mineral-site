@@ -51,9 +51,9 @@ export function MobileMenu({
       >
         <div className="flex items-center justify-between border-b border-silver px-5 py-4">
           <Image
-            src="/images/logo-lindoya-fonte-cristal.png"
+            src="/images/logo-lindoya-cristal.png"
             alt="Lindóya Mineral"
-            width={69}
+            width={60}
             height={60}
             className="h-12 w-auto object-contain"
           />
