@@ -100,14 +100,7 @@ export default function EmBrevePage() {
             </p>
           </div>
 
-          {/* Logo */}
-          <Image
-            src="/images/logo-lindoya-fonte-cristal.png"
-            alt="Lindóya Mineral"
-            width={260}
-            height={228}
-            className="mt-2 h-auto w-[180px] sm:w-[220px]"
-          />
+          {/* Logo só será revelada no dia da inauguração */}
 
           {wa && (
             <a
