@@ -14,7 +14,6 @@ export function StoreCard({ store }: { store: Store }) {
   const tags = [
     store.hasStill && "Sem gás",
     store.hasSparkling && "Com gás",
-    store.hasPremium && "Premium",
     store.hasPet && "PET",
   ].filter(Boolean) as string[];
 

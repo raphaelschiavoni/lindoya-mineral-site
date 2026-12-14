@@ -6,7 +6,7 @@ import { CTASection } from "@/components/ui/CTASection";
 export const metadata: Metadata = {
   title: "Nossos produtos",
   description:
-    "Conheça a linha Lindóya Mineral — água mineral natural com e sem gás, nas versões premium, PET e galões retornáveis, para casa, food service e distribuição.",
+    "Conheça a linha Lindóya Mineral — água mineral natural com e sem gás, em garrafas PET de 510 ml e 1 L, para casa, food service e distribuição.",
   alternates: { canonical: "/produtos" },
 };
 

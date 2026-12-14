@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 
 const advantages = [
   { icon: TrendingUp, title: "Marca de tradição", text: "Uma identidade forte e reconhecida, com história e apelo comercial." },
-  { icon: Boxes, title: "Portfólio versátil", text: "Linha para diferentes canais: premium, PET e retornáveis." },
+  { icon: Boxes, title: "Portfólio versátil", text: "Linha PET em 510 ml e 1 L, com e sem gás, para diferentes canais." },
   { icon: Headset, title: "Suporte ao distribuidor", text: "Atendimento comercial e relacionamento de longo prazo." },
   { icon: FileImage, title: "Materiais de marketing", text: "Peças e materiais de apoio para impulsionar as vendas." },
 ];

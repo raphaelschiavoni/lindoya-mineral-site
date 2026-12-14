@@ -8,7 +8,7 @@ import { buildWhatsAppLink } from "@/lib/whatsapp";
 
 const benefits = [
   "Sua logomarca no rótulo, com a pureza e a qualidade da nossa fonte.",
-  "Escolha dos formatos e volumes da linha, do dia a dia à mesa premium.",
+  "Garrafas PET de 510 ml e 1 L, com e sem gás, no volume que o seu negócio precisa.",
   "Apoio do nosso time comercial do primeiro pedido ao pós-venda.",
 ];
 
@@ -22,13 +22,13 @@ export function PrivateLabelSection() {
     <section className="bg-navy-texture text-white">
       <div className="container grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-2">
         <Reveal direction="left" className="relative order-2 flex justify-center lg:order-1">
-          <div className="relative aspect-[4/5] w-full max-w-sm overflow-hidden rounded-card shadow-raised ring-1 ring-gold/20">
+          <div className="relative aspect-[5/4] w-full max-w-lg overflow-hidden rounded-card bg-white shadow-raised ring-1 ring-gold/20">
             <Image
-              src="/images/pet-premium-azul-vermelha-lindoya-mineral.png"
+              src="/images/linha-pet-lindoya-mineral.png"
               alt="Garrafas Lindóya Mineral para projetos de marca própria"
               fill
-              sizes="(max-width: 768px) 80vw, 380px"
-              className="object-cover"
+              sizes="(max-width: 768px) 90vw, 512px"
+              className="object-contain"
             />
           </div>
         </Reveal>

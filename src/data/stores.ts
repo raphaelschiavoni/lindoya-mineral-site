@@ -15,7 +15,6 @@ export type Store = {
   state: string;
   neighborhood: string;
   phone?: string;
-  hasPremium: boolean;
   hasPet: boolean;
   hasSparkling: boolean;
   hasStill: boolean;
@@ -46,7 +45,6 @@ export const stores: Store[] = [
     city: "Lindóia",
     state: "SP",
     neighborhood: "Centro",
-    hasPremium: true,
     hasPet: true,
     hasSparkling: true,
     hasStill: true,
@@ -61,7 +59,6 @@ export const stores: Store[] = [
     city: "Serra Negra",
     state: "SP",
     neighborhood: "Jardim",
-    hasPremium: true,
     hasPet: false,
     hasSparkling: true,
     hasStill: true,
@@ -76,7 +73,6 @@ export const stores: Store[] = [
     city: "Amparo",
     state: "SP",
     neighborhood: "Zona Rural",
-    hasPremium: true,
     hasPet: true,
     hasSparkling: false,
     hasStill: true,

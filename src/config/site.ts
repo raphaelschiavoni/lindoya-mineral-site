@@ -10,7 +10,7 @@ export const siteConfig = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? companyInfo.website,
   locale: "pt_BR",
   themeColor: "#16233f",
-  ogImage: "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
+  ogImage: "/images/og-lindoya-mineral.jpg",
   keywords: [
     "Lindóya Mineral",
     "água mineral Lindóya",
@@ -21,7 +21,7 @@ export const siteConfig = {
     "fornecedor de água mineral",
     "água mineral com gás",
     "água mineral sem gás",
-    "água premium 510ml",
+    "água mineral 510ml",
   ],
 } as const;
 

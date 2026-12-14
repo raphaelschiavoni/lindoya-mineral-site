@@ -36,7 +36,7 @@ export const commercialMaterials: CommercialMaterial[] = [
     description:
       "Portfólio completo com fotos, volumes e descrições comerciais da linha Lindóya Mineral.",
     category: "Vendas",
-    coverImage: "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
+    coverImage: "/images/linha-pet-lindoya-mineral.png",
     format: "PDF",
     size: "—",
     url: "#",
@@ -49,7 +49,7 @@ export const commercialMaterials: CommercialMaterial[] = [
     description:
       "Condições e tabela de preços para distribuidores e representantes.",
     category: "Vendas",
-    coverImage: "/images/pet-premium-lindoya-mineral.png",
+    coverImage: "/images/pet-nova-lindoya-mineral.jpeg",
     format: "PDF",
     size: "—",
     url: "#",

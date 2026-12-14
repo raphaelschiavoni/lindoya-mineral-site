@@ -1,6 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
-import { ArrowRight, Wine, Droplet } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
 import { AudienceCard } from "@/components/home/AudienceCard";
 import { PrivateLabelSection } from "@/components/home/PrivateLabelSection";
@@ -52,9 +51,9 @@ export default function HomePage() {
               description="Da rotina da sua casa à mesa de restaurantes, hotéis, empresas e eventos, conheça as opções da Lindóya Mineral."
             />
           </Reveal>
-          <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-4">
             {featured.map((product, i) => (
-              <Reveal key={product.id} delay={(i % 3) * 0.08} className="h-full">
+              <Reveal key={product.id} delay={(i % 4) * 0.08} className="h-full">
                 <ProductCard product={product} />
               </Reveal>
             ))}
@@ -175,43 +174,6 @@ export default function HomePage() {
       {/* 8.6b Marca própria (white-label) */}
       <PrivateLabelSection />
 
-      {/* 8.7 Destaque da linha premium */}
-      <section className="bg-silver-texture">
-        <div className="container py-16 sm:py-24">
-          <Reveal>
-            <SectionHeading
-              eyebrow="Linha Premium"
-              title="Elegância à mesa. Pureza em cada detalhe."
-              description="A linha premium da Lindóya Mineral para restaurantes, hotéis, eventos e ocasiões especiais."
-            />
-          </Reveal>
-          <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            <Reveal delay={0.05} className="h-full">
-              <PremiumColumn
-                icon={Droplet}
-                tone="still"
-                title="Sem gás"
-                volume="510 ml"
-                text="Identificada pela cor azul, para restaurantes, hotéis, eventos e o consumo à mesa."
-                image="/images/produtos/premium-510-sem-gas.png"
-                href="/produtos/premium-510ml-sem-gas"
-              />
-            </Reveal>
-            <Reveal delay={0.15} className="h-full">
-              <PremiumColumn
-                icon={Wine}
-                tone="sparkling"
-                title="Com gás"
-                volume="510 ml"
-                text="Identificada pela cor vinho, para gastronomia, encontros e ocasiões especiais."
-                image="/images/produtos/premium-510-com-gas.png"
-                href="/produtos/premium-510ml-com-gas"
-              />
-            </Reveal>
-          </div>
-        </div>
-      </section>
-
       {/* 8.8 Onde encontrar (teaser) */}
       <section className="bg-navy-texture text-white">
         <div className="container flex flex-col items-center gap-6 py-16 text-center sm:py-20">
@@ -257,52 +219,5 @@ export default function HomePage() {
         </div>
       </section>
     </>
-  );
-}
-
-function PremiumColumn({
-  icon: Icon,
-  tone,
-  title,
-  volume,
-  text,
-  image,
-  href,
-}: {
-  icon: typeof Droplet;
-  tone: "still" | "sparkling";
-  title: string;
-  volume: string;
-  text: string;
-  image: string;
-  href: string;
-}) {
-  const accent = tone === "sparkling" ? "text-sparkling" : "text-navy";
-  const ring = tone === "sparkling" ? "ring-sparkling/20" : "ring-navy/15";
-  return (
-    <Link
-      href={href}
-      className="group flex h-full items-center gap-4 overflow-hidden rounded-card border border-silver bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-raised sm:gap-6"
-    >
-      <div className="relative aspect-[4/5] w-32 shrink-0 self-stretch overflow-hidden bg-[#fefeff] sm:w-44">
-        <Image
-          src={image}
-          alt={`Garrafa premium ${title}`}
-          fill
-          sizes="(max-width: 640px) 128px, 176px"
-          className="origin-bottom scale-[1.3] object-contain transition-transform duration-500 group-hover:scale-[1.36]"
-        />
-      </div>
-      <div className="flex flex-col gap-2 py-5 pr-5 sm:py-8 sm:pr-8">
-        <span className={`inline-flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-wideish ring-1 ${ring} ${accent} w-fit rounded-full px-3 py-1`}>
-          <Icon className="h-3.5 w-3.5" /> {title}
-        </span>
-        <h3 className="font-serif text-2xl font-medium text-navy">Premium {volume}</h3>
-        <p className="font-sans text-sm leading-relaxed text-muted">{text}</p>
-        <span className="mt-1 inline-flex items-center gap-1 font-sans text-sm font-semibold text-navy transition-colors group-hover:text-gold">
-          Ver detalhes <ArrowRight className="h-4 w-4" />
-        </span>
-      </div>
-    </Link>
   );
 }

@@ -1,4 +1,4 @@
-export type ProductCategory = "premium" | "pet";
+export type ProductCategory = "pet";
 
 export type Product = {
   id: string;
@@ -19,72 +19,18 @@ export type Product = {
 };
 
 export const categoryLabels: Record<ProductCategory, string> = {
-  premium: "Linha Premium",
   pet: "Linha PET",
 };
 
 /**
- * Catálogo Lindóya Mineral (linha atual).
+ * Catálogo Lindóya Mineral (linha atual): só PET 510 ml e 1 L, com e sem gás.
+ * NÃO existe linha Premium (garrafas de vidro) — não reintroduzir.
  *
  * TODO: A composição química, dados de embalagem e demais especificações
  * técnicas devem ser confirmados e aprovados pela equipe responsável antes
  * da publicação. Nenhum dado técnico não confirmado foi incluído aqui.
  */
 export const products: Product[] = [
-  {
-    id: "premium-510-sem-gas",
-    slug: "premium-510ml-sem-gas",
-    name: "Lindóya Mineral Premium 510 ml — Sem Gás",
-    category: "premium",
-    categoryLabel: categoryLabels.premium,
-    volume: "510 ml",
-    sparkling: false,
-    image: "/images/produtos/premium-510-sem-gas.png",
-    gallery: [
-      "/images/produtos/premium-510-sem-gas.png",
-      "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
-    ],
-    shortDescription:
-      "Água mineral natural sem gás na garrafa premium azul, para a mesa e ocasiões especiais.",
-    description:
-      "A linha premium sem gás da Lindóya Mineral traduz elegância e pureza em cada detalhe. Identificada pela cor azul, é a escolha para restaurantes, hotéis, eventos e para o consumo à mesa, unindo a leveza da água mineral natural à tradição da marca.",
-    recommendedFor: ["Restaurantes", "Hotéis", "Eventos", "Consumo à mesa"],
-    specifications: [
-      { label: "Volume", value: "510 ml" },
-      { label: "Tipo", value: "Sem gás" },
-      { label: "Linha", value: "Premium" },
-      { label: "Identificação", value: "Azul" },
-    ],
-    featured: true,
-    available: true,
-  },
-  {
-    id: "premium-510-com-gas",
-    slug: "premium-510ml-com-gas",
-    name: "Lindóya Mineral Premium 510 ml — Com Gás",
-    category: "premium",
-    categoryLabel: categoryLabels.premium,
-    volume: "510 ml",
-    sparkling: true,
-    image: "/images/produtos/premium-510-com-gas.png",
-    gallery: [
-      "/images/produtos/premium-510-com-gas.png",
-      "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
-    ],
-    shortDescription:
-      "Água mineral natural com gás na garrafa premium vermelha, para gastronomia e encontros especiais.",
-    description:
-      "A versão com gás da linha premium, identificada pela cor vinho, acompanha a gastronomia, os encontros e as ocasiões especiais. Mesma pureza de origem, com a efervescência que valoriza a experiência à mesa.",
-    recommendedFor: ["Gastronomia", "Restaurantes", "Hotéis", "Ocasiões especiais"],
-    specifications: [
-      { label: "Volume", value: "510 ml" },
-      { label: "Tipo", value: "Com gás" },
-      { label: "Linha", value: "Premium" },
-      { label: "Identificação", value: "Vinho" },
-    ],
-    featured: true,
-    available: true,
-  },
   {
     id: "pet-510-sem-gas",
     slug: "pet-510ml-sem-gas",
@@ -185,8 +131,8 @@ export const products: Product[] = [
 
 export const productFilters: { key: string; label: string; test: (p: Product) => boolean }[] = [
   { key: "todos", label: "Todos", test: () => true },
-  { key: "premium", label: "Premium", test: (p) => p.category === "premium" },
-  { key: "pet", label: "PET", test: (p) => p.category === "pet" },
+  { key: "510", label: "510 ml", test: (p) => p.volume === "510 ml" },
+  { key: "1l", label: "1 L", test: (p) => p.volume === "1 L" },
   { key: "sem-gas", label: "Sem gás", test: (p) => !p.sparkling },
   { key: "com-gas", label: "Com gás", test: (p) => p.sparkling },
 ];

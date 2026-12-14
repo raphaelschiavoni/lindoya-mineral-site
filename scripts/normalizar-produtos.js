@@ -14,8 +14,6 @@ const jobs = [
   { src: "pet-510ml-com-gas.png", out: "pet-510-com-gas.png", h: H510 },
   { src: "pet-1l-sem-gas.png", out: "pet-1l-sem-gas.png", h: H1L },
   { src: "pet-1l-com-gas.png", out: "pet-1l-com-gas.png", h: H1L },
-  { src: "pet-premium-lindoya-mineral.png", crop: "left", out: "premium-510-sem-gas.png", h: H510 },
-  { src: "pet-premium-lindoya-mineral.png", crop: "right", out: "premium-510-com-gas.png", h: H510 },
 ];
 (async () => {
   for (const j of jobs) {
