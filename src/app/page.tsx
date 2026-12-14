@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Wine, Droplet } from "lucide-react";
 import { HeroSection } from "@/components/home/HeroSection";
 import { AudienceCard } from "@/components/home/AudienceCard";
+import { PrivateLabelSection } from "@/components/home/PrivateLabelSection";
 import { ProductCard } from "@/components/product/ProductCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { GoldDivider } from "@/components/ui/GoldDivider";
@@ -176,6 +177,9 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      {/* 8.6b Marca própria (white-label) */}
+      <PrivateLabelSection />
 
       {/* 8.7 Destaque da linha premium */}
       <section className="bg-silver-texture">
