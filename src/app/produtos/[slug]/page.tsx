@@ -84,7 +84,7 @@ export default async function ProductPage({ params }: Params) {
         <div className="container grid items-start gap-10 pb-16 lg:grid-cols-2">
           {/* Galeria */}
           <div className="flex flex-col gap-4">
-            <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-card border border-silver bg-white">
+            <div className="relative flex aspect-[4/5] items-center justify-center overflow-hidden rounded-card border border-silver bg-[#fefeff]">
               {product.image ? (
                 <Image
                   src={product.image}
@@ -92,7 +92,7 @@ export default async function ProductPage({ params }: Params) {
                   fill
                   priority
                   sizes="(max-width: 1024px) 90vw, 500px"
-                  className="object-contain p-8"
+                  className="object-contain"
                 />
               ) : (
                 <div className="flex flex-col items-center gap-3 text-muted">
@@ -212,7 +212,7 @@ export default async function ProductPage({ params }: Params) {
         <section className="bg-white">
           <div className="container py-16 sm:py-20">
             <SectionHeading eyebrow="Também da nossa linha" title="Produtos relacionados" />
-            <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-3">
               {related.map((p) => (
                 <ProductCard key={p.id} product={p} />
               ))}

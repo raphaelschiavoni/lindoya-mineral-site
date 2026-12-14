@@ -7,7 +7,7 @@ export function AudienceCard({ path }: { path: AudiencePath }) {
   return (
     <Link
       href={href}
-      className="group flex flex-col gap-5 rounded-card border border-silver bg-white p-7 shadow-card transition-all duration-300 ease-smooth hover:-translate-y-1 hover:border-gold/40 hover:shadow-raised"
+      className="group flex h-full flex-col gap-4 rounded-card border border-silver bg-white p-6 shadow-card sm:gap-5 sm:p-7 transition-all duration-300 ease-smooth hover:-translate-y-1 hover:border-gold/40 hover:shadow-raised"
     >
       <span className="flex h-14 w-14 items-center justify-center rounded-full bg-navy/5 text-gold transition-colors group-hover:bg-gold group-hover:text-white">
         <Icon className="h-6 w-6" />

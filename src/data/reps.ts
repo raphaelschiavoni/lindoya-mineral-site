@@ -30,9 +30,9 @@ export const reps: Rep[] = [
     id: "demo-vendedor-1",
     name: "Representante (exemplo)",
     type: "vendedor",
-    city: "Águas de Lindóia",
+    city: "Lindóia",
     state: "SP",
-    regions: ["Águas de Lindóia", "Serra Negra", "Amparo"],
+    regions: ["Lindóia", "Serra Negra", "Amparo"],
     whatsapp: "",
   },
   {

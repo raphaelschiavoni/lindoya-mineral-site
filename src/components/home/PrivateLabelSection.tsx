@@ -22,13 +22,13 @@ export function PrivateLabelSection() {
     <section className="bg-navy-texture text-white">
       <div className="container grid items-center gap-12 py-16 sm:py-24 lg:grid-cols-2">
         <Reveal direction="left" className="relative order-2 flex justify-center lg:order-1">
-          <div className="relative aspect-[4/5] w-full max-w-sm">
+          <div className="relative aspect-[4/5] w-full max-w-sm overflow-hidden rounded-card shadow-raised ring-1 ring-gold/20">
             <Image
-              src="/images/pet-premium-lindoya-mineral.png"
-              alt="Garrafa Lindóya Mineral para projetos de marca própria"
+              src="/images/pet-premium-azul-vermelha-lindoya-mineral.png"
+              alt="Garrafas Lindóya Mineral para projetos de marca própria"
               fill
-              sizes="(max-width: 768px) 70vw, 380px"
-              className="object-contain drop-shadow-2xl"
+              sizes="(max-width: 768px) 80vw, 380px"
+              className="object-cover"
             />
           </div>
         </Reveal>

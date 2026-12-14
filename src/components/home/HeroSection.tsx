@@ -7,14 +7,13 @@ import { Button } from "@/components/ui/Button";
 import { GoldDivider } from "@/components/ui/GoldDivider";
 
 /**
- * Vídeo de fundo do hero.
- * Coloque o clipe em: public/videos/hero-water.mp4 (e, opcional, .webm).
- * Enquanto o arquivo não existir, o `poster` (foto real) é exibido — o hero
- * nunca fica quebrado.
+ * Vídeo de fundo do hero: loop só de água (superfície em câmera lenta),
+ * recortado do filme Higgsfield. Versão vertical leve para celular.
+ * Ao trocar o vídeo, use um NOME NOVO de arquivo (o Cloudflare guarda cache).
  */
-const HERO_VIDEO_MP4 = "/videos/hero-water.mp4";
-const HERO_VIDEO_WEBM = "/videos/hero-water.webm";
-const HERO_POSTER = "/images/fonte-serra-lindoya-mineral.png";
+const HERO_VIDEO_DESKTOP = "/videos/hero-agua.mp4";
+const HERO_VIDEO_MOBILE = "/videos/hero-agua-mobile.mp4";
+const HERO_POSTER = "/videos/hero-agua-poster.jpg";
 
 // Sombra sutil no texto para legibilidade sobre o vídeo (sem overlay colorido).
 const TEXT_SHADOW = { textShadow: "0 1px 16px rgba(0,0,0,0.55)" } as const;
@@ -41,8 +40,8 @@ export function HeroSection() {
         preload="metadata"
         aria-hidden="true"
       >
-        <source src={HERO_VIDEO_WEBM} type="video/webm" />
-        <source src={HERO_VIDEO_MP4} type="video/mp4" />
+        <source media="(max-width: 767px)" src={HERO_VIDEO_MOBILE} type="video/mp4" />
+        <source src={HERO_VIDEO_DESKTOP} type="video/mp4" />
       </video>
 
       <div className="container relative z-10 flex py-16">

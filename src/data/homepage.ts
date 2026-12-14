@@ -20,14 +20,14 @@ export const heroContent = {
   title: "Pureza que nasce da tradição.",
   description:
     "Da fonte para a sua mesa, a Lindóya Mineral une origem, qualidade e uma história que atravessa gerações.",
-  seal: "Águas de Lindóia — SP",
+  seal: "Lindóia — SP",
   primaryCta: { label: "Conheça nossos produtos", href: "/produtos" },
   secondaryCta: { label: "Seja um distribuidor", href: "/seja-um-distribuidor" },
 };
 
 export const differentials: { icon: LucideIcon; title: string }[] = [
   { icon: Droplets, title: "Água mineral natural" },
-  { icon: Mountain, title: "Fonte em Águas de Lindóia" },
+  { icon: Mountain, title: "Fonte em Lindóia" },
   { icon: Sparkles, title: "Opções com e sem gás" },
   { icon: Headset, title: "Atendimento para consumidores e distribuidores" },
 ];

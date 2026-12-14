@@ -6,7 +6,7 @@ export const siteConfig = {
   shortName: "Lindóya",
   tagline: "Fonte de pureza e tradição",
   description:
-    "Água mineral natural da região de Águas de Lindóia (SP). Da fonte para a sua mesa: origem, qualidade e uma história que atravessa gerações. Opções com e sem gás para consumidores, empresas e distribuidores.",
+    "Água mineral natural da região de Lindóia (SP). Da fonte para a sua mesa: origem, qualidade e uma história que atravessa gerações. Opções com e sem gás para consumidores, empresas e distribuidores.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? companyInfo.website,
   locale: "pt_BR",
   themeColor: "#16233f",
@@ -14,7 +14,7 @@ export const siteConfig = {
   keywords: [
     "Lindóya Mineral",
     "água mineral Lindóya",
-    "água mineral de Águas de Lindóia",
+    "água mineral de Lindóia",
     "distribuidor de água mineral",
     "água mineral para restaurantes",
     "água mineral para hotéis",

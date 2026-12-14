@@ -28,7 +28,7 @@ const pillars = [
   {
     icon: Mountain,
     title: "Origem da água",
-    text: "Água mineral natural proveniente da tradicional região hidromineral de Águas de Lindóia (SP).",
+    text: "Água mineral natural proveniente da tradicional região hidromineral de Lindóia (SP).",
   },
   {
     icon: Droplets,

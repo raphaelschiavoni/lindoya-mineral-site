@@ -39,9 +39,9 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.premium,
     volume: "510 ml",
     sparkling: false,
-    image: "/images/pet-premium-lindoya-mineral.png",
+    image: "/images/produtos/premium-510-sem-gas.png",
     gallery: [
-      "/images/pet-premium-lindoya-mineral.png",
+      "/images/produtos/premium-510-sem-gas.png",
       "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
     ],
     shortDescription:
@@ -66,10 +66,10 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.premium,
     volume: "510 ml",
     sparkling: true,
-    image: "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
+    image: "/images/produtos/premium-510-com-gas.png",
     gallery: [
+      "/images/produtos/premium-510-com-gas.png",
       "/images/pet-premium-azul-vermelha-lindoya-mineral.png",
-      "/images/pet-premium-lindoya-mineral.png",
     ],
     shortDescription:
       "Água mineral natural com gás na garrafa premium vermelha, para gastronomia e encontros especiais.",
@@ -93,8 +93,8 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.pet,
     volume: "510 ml",
     sparkling: false,
-    image: "/images/pet-510ml-sem-gas.png",
-    gallery: ["/images/pet-510ml-sem-gas.png"],
+    image: "/images/produtos/pet-510-sem-gas.png",
+    gallery: ["/images/produtos/pet-510-sem-gas.png"],
     shortDescription:
       "Praticidade para o dia a dia, no formato ideal para o consumo individual.",
     description:
@@ -117,8 +117,8 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.pet,
     volume: "510 ml",
     sparkling: true,
-    image: "/images/pet-510ml-com-gas.png",
-    gallery: ["/images/pet-510ml-com-gas.png"],
+    image: "/images/produtos/pet-510-com-gas.png",
+    gallery: ["/images/produtos/pet-510-com-gas.png"],
     shortDescription:
       "A leveza da água com gás no formato individual, para o dia a dia e as refeições.",
     description:
@@ -141,8 +141,8 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.pet,
     volume: "1 L",
     sparkling: false,
-    image: "/images/pet-1l-sem-gas.png",
-    gallery: ["/images/pet-1l-sem-gas.png"],
+    image: "/images/produtos/pet-1l-sem-gas.png",
+    gallery: ["/images/produtos/pet-1l-sem-gas.png"],
     shortDescription:
       "O tamanho ideal para acompanhar as refeições e o dia a dia em casa.",
     description:
@@ -165,8 +165,8 @@ export const products: Product[] = [
     categoryLabel: categoryLabels.pet,
     volume: "1 L",
     sparkling: true,
-    image: "/images/pet-1l-com-gas.png",
-    gallery: ["/images/pet-1l-com-gas.png"],
+    image: "/images/produtos/pet-1l-com-gas.png",
+    gallery: ["/images/produtos/pet-1l-com-gas.png"],
     shortDescription:
       "Água com gás no tamanho família, para a mesa e os momentos em casa.",
     description:

@@ -1,14 +1,12 @@
-Coloque aqui o vídeo de fundo do hero:
+Vídeo de fundo do hero (home)
 
-  public/videos/hero-water.mp4    (obrigatório)
-  public/videos/hero-water.webm   (opcional, melhor compressão)
+  hero-agua.mp4          1920x1080, desktop (~3,8 MB)
+  hero-agua-mobile.mp4   720x1280, celular (vertical, mais escuro p/ leitura)
+  hero-agua-poster.jpg   quadro exibido enquanto o vídeo carrega
 
-Recomendações do clipe:
-- Água de verdade: nascente, água corrente, superfície ondulando ou
-  garrafa/copo sendo enchido. Tons claros/azulados combinam com a marca.
-- Duração 6-15s em loop, sem cortes bruscos.
-- Resolução 1920x1080 (ou 1280x720), MP4 (H.264), idealmente < 5 MB.
-- Sem áudio (o vídeo toca mudo).
+Origem: trecho só de água (4,1s–6,65s) do filme Higgsfield
+"hf_20260814_161907..." na pasta do cliente, em câmera lenta + loop
+ida-e-volta, com tratamento de cor puxado para o azul da marca.
 
-Enquanto o arquivo não existir, o hero exibe a foto "a fonte e a serra"
-como fundo (poster) — nada fica quebrado.
+IMPORTANTE: ao trocar o vídeo, use um NOME NOVO de arquivo e atualize
+src/components/home/HeroSection.tsx — o Cloudflare guarda cache de 1 ano.

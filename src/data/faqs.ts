@@ -5,7 +5,7 @@ export const qualityFaqs: FAQ[] = [
   {
     question: "De onde vem a água Lindóya Mineral?",
     answer:
-      "A Lindóya Mineral tem origem na tradicional região hidromineral de Águas de Lindóia, no interior de São Paulo, uma das mais reconhecidas do Brasil.",
+      "A Lindóya Mineral tem origem na tradicional região hidromineral de Lindóia, no interior de São Paulo, uma das mais reconhecidas do Brasil.",
   },
   {
     question: "A água contém glúten?",

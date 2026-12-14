@@ -10,7 +10,7 @@ import { legendText, legendValues } from "@/data/history";
 export const metadata: Metadata = {
   title: "Nossa história",
   description:
-    "A lenda da Índia Lindóya, a tradição hidromineral de Águas de Lindóia e a nova identidade da Lindóya Mineral: uma história que atravessa gerações.",
+    "A lenda da Índia Lindóya, a tradição hidromineral de Lindóia e a nova identidade da Lindóya Mineral: uma história que atravessa gerações.",
   alternates: { canonical: "/nossa-historia" },
 };
 
@@ -31,7 +31,7 @@ export default function NossaHistoriaPage() {
             <div className="relative aspect-[3/4] w-full max-w-sm overflow-hidden rounded-card shadow-raised">
               <Image
                 src="/images/fonte-serra-lindoya-mineral.png"
-                alt="A fonte e a serra da região de Águas de Lindóia"
+                alt="A fonte e a serra da região de Lindóia"
                 fill
                 sizes="(max-width: 768px) 80vw, 400px"
                 className="object-cover"
@@ -82,7 +82,7 @@ export default function NossaHistoriaPage() {
           <SectionHeading
             eyebrow="As águas da região"
             title="Uma linha do tempo de tradição."
-            description="Marcos históricos que ajudaram a construir a reputação das águas de Águas de Lindóia."
+            description="Marcos históricos que ajudaram a construir a reputação das águas de Lindóia."
           />
           <div className="mx-auto mt-14 max-w-3xl">
             <HistoryTimeline />

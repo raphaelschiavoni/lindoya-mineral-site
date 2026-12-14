@@ -26,7 +26,7 @@ export const historyTimeline: TimelineItem[] = [
     year: "1909",
     title: "Início da tradição das Thermas de Lindoya",
     description:
-      "Consolida-se a tradição hidromineral da região, marco de uma história ligada às águas de Águas de Lindóia.",
+      "Consolida-se a tradição hidromineral da região, marco de uma história ligada às águas de Lindóia.",
   },
   {
     year: "1926",

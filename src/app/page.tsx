@@ -21,7 +21,6 @@ import { products } from "@/data/products";
 
 export default function HomePage() {
   const featured = products.filter((p) => p.featured);
-  const DistIcon = distributionSection.icon;
 
   return (
     <>
@@ -53,9 +52,9 @@ export default function HomePage() {
               description="Da rotina da sua casa à mesa de restaurantes, hotéis, empresas e eventos, conheça as opções da Lindóya Mineral."
             />
           </Reveal>
-          <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-6 lg:grid-cols-3">
             {featured.map((product, i) => (
-              <Reveal key={product.id} delay={i * 0.1}>
+              <Reveal key={product.id} delay={(i % 3) * 0.08} className="h-full">
                 <ProductCard product={product} />
               </Reveal>
             ))}
@@ -80,7 +79,7 @@ export default function HomePage() {
           </Reveal>
           <div className="mt-12 grid gap-6 lg:grid-cols-3">
             {audiencePaths.map((path, i) => (
-              <Reveal key={path.title} delay={i * 0.1}>
+              <Reveal key={path.title} delay={i * 0.1} className="h-full">
                 <AudienceCard path={path} />
               </Reveal>
             ))}
@@ -169,11 +168,6 @@ export default function HomePage() {
                 Seja um distribuidor
               </Button>
             </div>
-            <p className="font-sans text-xs italic text-muted">
-              <DistIcon className="mr-1 inline h-3.5 w-3.5" />
-              Indicadores institucionais — dados quantitativos serão adicionados
-              conforme validação da empresa.
-            </p>
           </Reveal>
         </div>
       </section>
@@ -192,25 +186,25 @@ export default function HomePage() {
             />
           </Reveal>
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
-            <Reveal delay={0.05}>
+            <Reveal delay={0.05} className="h-full">
               <PremiumColumn
                 icon={Droplet}
                 tone="still"
                 title="Sem gás"
                 volume="510 ml"
                 text="Identificada pela cor azul, para restaurantes, hotéis, eventos e o consumo à mesa."
-                image="/images/pet-premium-lindoya-mineral.png"
+                image="/images/produtos/premium-510-sem-gas.png"
                 href="/produtos/premium-510ml-sem-gas"
               />
             </Reveal>
-            <Reveal delay={0.15}>
+            <Reveal delay={0.15} className="h-full">
               <PremiumColumn
                 icon={Wine}
                 tone="sparkling"
                 title="Com gás"
                 volume="510 ml"
                 text="Identificada pela cor vinho, para gastronomia, encontros e ocasiões especiais."
-                image="/images/pet-premium-azul-vermelha-lindoya-mineral.png"
+                image="/images/produtos/premium-510-com-gas.png"
                 href="/produtos/premium-510ml-com-gas"
               />
             </Reveal>
@@ -288,12 +282,18 @@ function PremiumColumn({
   return (
     <Link
       href={href}
-      className="group flex items-center gap-6 rounded-card border border-silver bg-white p-6 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-raised sm:p-8"
+      className="group flex h-full items-center gap-4 overflow-hidden rounded-card border border-silver bg-white shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-raised sm:gap-6"
     >
-      <div className="relative h-40 w-28 shrink-0 sm:h-52 sm:w-36">
-        <Image src={image} alt={`Garrafa premium ${title}`} fill sizes="160px" className="object-contain transition-transform duration-500 group-hover:scale-105" />
+      <div className="relative aspect-[4/5] w-32 shrink-0 self-stretch overflow-hidden bg-[#fefeff] sm:w-44">
+        <Image
+          src={image}
+          alt={`Garrafa premium ${title}`}
+          fill
+          sizes="(max-width: 640px) 128px, 176px"
+          className="origin-bottom scale-[1.3] object-contain transition-transform duration-500 group-hover:scale-[1.36]"
+        />
       </div>
-      <div className="flex flex-col gap-2">
+      <div className="flex flex-col gap-2 py-5 pr-5 sm:py-8 sm:pr-8">
         <span className={`inline-flex items-center gap-2 font-sans text-xs font-semibold uppercase tracking-wideish ring-1 ${ring} ${accent} w-fit rounded-full px-3 py-1`}>
           <Icon className="h-3.5 w-3.5" /> {title}
         </span>
