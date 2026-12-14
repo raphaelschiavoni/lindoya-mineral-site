@@ -2,14 +2,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { Instagram, Mail, MapPin, MessageCircle } from "lucide-react";
 import { footerNav } from "@/data/navigation";
-import { companyInfo, hasCompanyData } from "@/config/company";
+import { companyInfo, groupBrands, hasCompanyData } from "@/config/company";
 import { GoldDivider } from "@/components/ui/GoldDivider";
 import { JoinTeamCTA } from "@/components/ui/JoinTeamCTA";
 import { buildWhatsAppLink } from "@/lib/whatsapp";
 
 export function Footer() {
   const wa = buildWhatsAppLink("sales");
-  const year = 2025;
+  const year = new Date().getFullYear();
 
   return (
     <footer className="bg-navy-dark text-silver/80">
@@ -72,6 +72,27 @@ export function Footer() {
             </nav>
           ))}
         </div>
+
+        {groupBrands.length > 0 && (
+          <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-8 sm:flex-row sm:items-center sm:gap-3">
+            <span className="brand-eyebrow text-gold-light">Grupo · desde 1952</span>
+            <ul className="flex flex-wrap items-center gap-x-5 gap-y-1 font-sans text-sm">
+              {groupBrands.map((brand) => (
+                <li key={brand.url}>
+                  <a
+                    href={brand.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 transition-colors hover:text-gold"
+                  >
+                    {brand.name}
+                    <span className="text-silver/50">· {brand.location}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <GoldDivider align="left" className="my-10 opacity-60" />
 

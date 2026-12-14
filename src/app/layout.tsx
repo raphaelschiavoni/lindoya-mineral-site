@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Archivo } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { siteConfig } from "@/config/site";
@@ -9,16 +9,20 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppButton } from "@/components/whatsapp/WhatsAppButton";
 import { CookieBanner } from "@/components/ui/CookieBanner";
 
-const cormorant = Cormorant_Garamond({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Fontes auto-hospedadas (next/font/local) — sem dependência de rede no build.
+// Arquivos variáveis (woff2) cobrindo os pesos 400–700.
+const cormorant = localFont({
+  src: "./fonts/cormorant-garamond.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-cormorant",
   display: "swap",
 });
 
-const archivo = Archivo({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const archivo = localFont({
+  src: "./fonts/archivo.woff2",
+  weight: "400 700",
+  style: "normal",
   variable: "--font-archivo",
   display: "swap",
 });

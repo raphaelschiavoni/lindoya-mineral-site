@@ -22,6 +22,18 @@ export const companyInfo = {
   website: "https://www.lindoyamineral.com.br",
 } as const;
 
+/**
+ * Marcas irmãs do mesmo grupo (tradição desde 1952).
+ * Exibidas no rodapé como cross-link. Adicionar novas marcas aqui.
+ */
+export const groupBrands = [
+  {
+    name: "Jacutinga Saúde",
+    url: "https://jacutingasaude.com.br",
+    location: "Jacutinga-MG",
+  },
+] as const;
+
 /** Anos de tradição a partir do ano de fundação. */
 export function companyYears(): number {
   return new Date().getFullYear() - companyInfo.foundedYear;
